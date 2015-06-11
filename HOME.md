@@ -1,4 +1,4 @@
-#[Especificaciones](https://github.com/eaguirrezaba001/dsiweb/wiki/0.--ElTenedor---Desarrollo-de-sistemas-de-informaci%C3%B3n-web)
+#[Especificaciones](https://github.com/eaguirrezaba001/dsiweb/wiki/0.--ElTenedor:-especificaciones)
 
 
 ##1.- [Base de datos](https://github.com/eaguirrezaba001/dsiweb/wiki/1.--Base-de-datos)
